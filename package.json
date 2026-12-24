@@ -1,0 +1,1 @@
+{"name":"retix-ticket-resale-platform","version":"1.0.0","private":true,"description":"Learning MVP for ticket resale listings","main":"src/server.js","scripts":{"start":"node src/server.js","test":"node --test"},"engines":{"node":">=18"}}
